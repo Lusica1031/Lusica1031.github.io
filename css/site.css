@@ -403,8 +403,17 @@ a:hover {
 }
 
 .visitor-map {
-  margin-top: 24px;
-  opacity: .72;
+  margin-top: 30px;
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+}
+
+.visitor-map img,
+.visitor-map iframe,
+.visitor-map > div {
+  max-width: 100%;
+  height: auto;
 }
 
 /* ---------- Responsive ---------- */
