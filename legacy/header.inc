@@ -1,18 +1,19 @@
 <header class="site-header">
-  <h1 class="site-name">Siting Liu</h1>
+  <a class="site-name" href="../index.html">Siting Liu</a>
   <nav class="site-nav" aria-label="Main navigation">
-    <a href="#about">About</a>
-    <a href="#awards">Awards</a>
-    <a href="#publications">Publications</a>
-    <a href="#experience">Experience</a>
-    <a href="#teaching">Teaching</a>
-    <a href="#service">Service</a>
+    <a href="../index.html">About</a>
+    <a href="../pages/research.html">Research</a>
+    <a href="../pages/awards.html">Awards</a>
+    <a href="../pages/publications.html">Publications</a>
+    <a href="../pages/experience.html">Experience</a>
+    <a href="../pages/teaching.html">Teaching</a>
+    <a href="../pages/service.html">Service</a>
   </nav>
 </header>
 
 <section class="hero" id="about">
   <div class="hero-aside">
-    <img class="portrait" src="siting_portrait.jpg" alt="Portrait of Siting Liu" width="200" height="280" />
+    <img class="portrait" src="../siting_portrait.jpg" alt="Portrait of Siting Liu" width="200" height="280" />
     <div class="interests-aside">
       <span class="label">Research interests</span>
       <ul>
@@ -53,6 +54,7 @@
   // Give jemdoc-generated section headings stable anchor ids.
   document.addEventListener('DOMContentLoaded', function () {
     var ids = {
+      'Research Themes': 'research',
       'Awards': 'awards',
       'Publications': 'publications',
       'Experience': 'experience',

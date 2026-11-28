@@ -1,13 +1,44 @@
 # jemdoc: nodefaultcss
-# jemdoc: addcss{css/site.css}
+# jemdoc: addcss{../css/site.css}
 # jemdoc: title{Siting Liu}
 # jemdoc: nofooter
 
-# The deployed page is index.html. This source mirrors its section content;
-# the visual shell (header, nav, hero, footer) lives in header.inc / footer.inc.
-# jemdoc.py is Python 2 only, so port it before regenerating.
+# Legacy single-page source. The deployed site is now split across:
+#   index.html (About), pages/research.html, pages/awards.html, pages/publications.html,
+#   pages/experience.html, pages/teaching.html, pages/service.html.
+# The HTML files are the source of truth; the visual shell lives in
+# header.inc / footer.inc. jemdoc.py is Python 2 only, so port it before
+# regenerating anything from this file.
 
 #includeraw{header.inc}
+
+== Research Themes
+
+My work follows three threads. The deployed page renders each thread as an inline-SVG roadmap; the publication IDs below match the entries in the Publications section.
+
+=== Combinatorial Algorithm for Physical Design
+
+Algorithms that make placement, routing, and timing optimization tractable at scale: analytical placement, GPU-accelerated global routing, SAT-based rip-up and reroute, and submodular resource planning.
+
+- *Routing and interconnect*: C6, J2, C10 (FastGR, GPU-accelerated global routing); J5 (concurrent routing-topology timing optimization); C18, J9 (submodular bend-space planning; SAT-based rip-up and reroute)
+- *Placement and synthesis*: C2 (physical synthesis for neural-network processors); C5, J3 (DREAMPlace 4.0, timing-driven analytical placement)
+- *Timing and clock optimization*: C14 (pulsed-latch clock-network power optimization)
+
+=== Physical Design for 3D ICs
+
+A physical-design stack for face-to-face stacked 3D ICs, from bonding-terminal assignment and die-to-die placement to 3D global routing and power/TSV planning for memory-on-logic.
+
+- *Bonding and terminal assignment*: C12, J8 (routing-aware hybrid-bonding terminal assignment); C20 (differentiable timing-driven terminal assignment)
+- *Placement and macro*: J4 (analytical heterogeneous die-to-die 3D placement); C15 (divergence-theorem density gradients); C17 (IncreMacro-3D incremental macro placement)
+- *Routing and power delivery*: C16 (H3D heterogeneous-resource 3D global router); C19 (MoL-PAM, joint P/G TSV planning and macro refinement)
+
+=== AI for EDA
+
+Learning-based models and optimizers that predict and improve physical-design outcomes: timing and congestion prediction, learning-driven placement, thermal simulation, and robustness.
+
+- *Timing prediction*: C8 (restructure-tolerant timing prediction); J7 (PRO-TIME); J10 (LibTimer)
+- *Congestion and layout learning*: C1 (adversarial attack on a CNN layout hotspot detector); C11, J6 (Lay-Net congestion prediction)
+- *Learning-driven optimization*: C3 (deep-learning-enabled routability optimization); C7 (distribution-shift mitigation for congestion optimization); C9 (deep Steiner-point refinement); C4, J1 (multi-fidelity HLS directives optimization); C13 (ThePlace, operator-learning thermal simulation)
 
 == Awards
 - *AI for EDA Technology Roadmap Contribution Award*, EDA², 2026

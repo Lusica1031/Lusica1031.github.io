@@ -73,7 +73,31 @@ body {
   transition: color .15s ease;
 }
 
+.site-nav a { position: relative; }
+
 .site-nav a:hover { color: var(--ink); }
+
+.site-nav a.active { color: var(--ink); }
+
+.site-nav a.active::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: -7px;
+  height: 2px;
+  background: var(--accent);
+}
+
+a.site-name {
+  display: block;
+  text-decoration: none;
+}
+
+a.site-name:hover {
+  color: var(--accent);
+  text-decoration: none;
+}
 
 /* ---------- Hero / profile ---------- */
 
@@ -236,7 +260,7 @@ body {
 
 .hero-links a:not(.btn) {
   font-family: var(--sans);
-  font-size: 12.5px;
+  font-size: 14px;
   letter-spacing: .02em;
   color: var(--muted);
   text-decoration: underline;
@@ -277,6 +301,24 @@ body {
   font-size: 1.05em;
   line-height: 1;
 }
+
+/* ---------- Page shell ---------- */
+
+.page-main { min-height: 50vh; }
+
+.page-title {
+  margin: 52px 0 30px;
+  padding: 0 0 16px;
+  border-bottom: 1px solid var(--ink);
+  font-family: var(--serif);
+  font-size: clamp(28px, 4vw, 36px);
+  font-weight: 400;
+  line-height: 1.1;
+  letter-spacing: .005em;
+  color: var(--ink);
+}
+
+.page-main h3:first-of-type { margin-top: 0; }
 
 /* ---------- Sections ---------- */
 
@@ -341,6 +383,11 @@ li ul {
   content: "·";
   margin: 0 .45em;
   color: var(--rule-soft);
+}
+
+.award {
+  color: var(--accent);
+  font-weight: 700;
 }
 
 .entry-list.stacked .meta {
@@ -416,6 +463,207 @@ a:hover {
   height: auto;
 }
 
+/* ---------- Research themes ---------- */
+
+.section-intro {
+  max-width: 64ch;
+  margin: -4px 0 0;
+  color: var(--muted);
+  font-size: 16px;
+}
+
+.topic {
+  margin-top: 46px;
+  padding-top: 30px;
+  border-top: 1px solid var(--rule-soft);
+}
+
+.topic-head {
+  display: grid;
+  grid-template-columns: 74px minmax(0, 1fr);
+  gap: 20px;
+  align-items: baseline;
+}
+
+.topic-no {
+  font-family: var(--sans);
+  font-size: 10.5px;
+  font-weight: 700;
+  letter-spacing: .16em;
+  text-transform: uppercase;
+  color: var(--accent);
+  white-space: nowrap;
+}
+
+.topic-title {
+  margin: 0 0 8px;
+  font-family: var(--serif);
+  font-size: 21px;
+  font-weight: 400;
+  line-height: 1.25;
+  letter-spacing: normal;
+  text-transform: none;
+  color: var(--ink);
+}
+
+.topic-desc {
+  max-width: 64ch;
+  margin: 0;
+  color: var(--muted);
+  font-size: 15.5px;
+  line-height: 1.6;
+}
+
+/* Roadmap figures */
+
+.roadmap { margin: 26px 0 0; }
+
+.roadmap-scroll {
+  overflow-x: auto;
+  -webkit-overflow-scrolling: touch;
+}
+
+.roadmap-svg {
+  display: block;
+  width: 100%;
+  height: auto;
+  min-width: 620px;
+  overflow: visible;
+}
+
+
+/* SVG marks */
+
+.rd-year {
+  font-family: var(--sans);
+  font-size: 10.5px;
+  font-weight: 600;
+  letter-spacing: .14em;
+  fill: var(--muted);
+}
+
+.rd-grid {
+  stroke: rgba(29, 35, 43, .08);
+  stroke-width: 1;
+  stroke-dasharray: 2 4;
+}
+
+.rd-lane-line { stroke: var(--rule-soft); stroke-width: 1; }
+.rd-lane-arrow { stroke: var(--rule-soft); stroke-width: 1; fill: none; }
+
+.rd-lane-label {
+  font-family: var(--sans);
+  font-size: 9.5px;
+  font-weight: 600;
+  letter-spacing: .04em;
+  fill: var(--ink);
+}
+
+.rd-dot {
+  fill: var(--ink);
+  stroke: var(--paper);
+  stroke-width: 2;
+  transition: fill .15s ease;
+}
+
+.rd-dot.award { fill: var(--accent); }
+
+.rd-id {
+  font-family: var(--sans);
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: .04em;
+  fill: var(--muted);
+  transition: fill .15s ease;
+}
+
+.rd-title {
+  font-family: var(--sans);
+  font-size: 11px;
+  font-weight: 400;
+  fill: var(--ink);
+}
+
+.rd-node a { text-decoration: none; cursor: pointer; }
+
+.rd-node a:hover .rd-dot,
+.rd-node a:focus-visible .rd-dot { fill: var(--accent); }
+
+.rd-node a:hover .rd-id,
+.rd-node a:focus-visible .rd-id { fill: var(--accent); }
+
+.rd-node a:focus-visible { outline: none; }
+
+/* Publication map */
+
+.topic-pubs { margin-top: 24px; }
+
+.topic-pubs-label {
+  display: block;
+  margin-bottom: 10px;
+  font-family: var(--sans);
+  font-size: 10px;
+  font-weight: 600;
+  letter-spacing: .18em;
+  text-transform: uppercase;
+  color: var(--muted);
+}
+
+.pub-map {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 0 30px;
+}
+
+.pub-map li {
+  display: flex;
+  align-items: baseline;
+  gap: 9px;
+  margin: 0 0 8px;
+  font-size: 14px;
+  line-height: 1.45;
+}
+
+.pub-id {
+  flex: none;
+  min-width: 34px;
+  padding: 1px 4px;
+  border: 1px solid var(--rule-soft);
+  font-family: var(--sans);
+  font-size: 10px;
+  font-weight: 600;
+  letter-spacing: .03em;
+  text-align: center;
+  text-decoration: none;
+  color: var(--ink);
+  transition: background .15s ease, color .15s ease, border-color .15s ease;
+}
+
+.pub-id:hover,
+.pub-id:focus-visible {
+  background: var(--ink);
+  border-color: var(--ink);
+  color: var(--paper);
+  text-decoration: none;
+}
+
+.pub-meta {
+  display: block;
+  font-family: var(--sans);
+  font-size: 10.5px;
+  letter-spacing: .03em;
+  color: var(--muted);
+}
+
+/* Highlight the publication a roadmap badge points to */
+
+li[id^="pub-"] { scroll-margin-top: 20px; }
+
+li[id^="pub-"]:target p {
+  background: #f1e7d6;
+  box-shadow: 0 0 0 4px #f1e7d6;
+}
+
 /* ---------- Responsive ---------- */
 
 @media (max-width: 680px) {
@@ -474,4 +722,20 @@ a:hover {
   }
 
   h3 + ul li { margin-bottom: 16px; }
+
+  .topic-head {
+    grid-template-columns: 1fr;
+    gap: 8px;
+  }
+
+  .topic-title { font-size: 19px; }
+
+  .page-title {
+    margin-top: 36px;
+    font-size: 28px;
+  }
+
+  .pub-map { grid-template-columns: 1fr; }
+
+  .roadmap-svg { min-width: 700px; }
 }

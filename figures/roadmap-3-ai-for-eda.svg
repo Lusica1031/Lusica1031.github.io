@@ -1,0 +1,101 @@
+<svg class="roadmap-svg" width="780" height="356" viewBox="0 0 780 356" role="img" aria-labelledby="rm3-title rm3-desc" xmlns="http://www.w3.org/2000/svg">
+<title id="rm3-title">Topic 3 roadmap: AI for EDA</title>
+<desc id="rm3-desc">A timeline from 2021 to 2026 across three lanes: timing prediction, congestion and layout learning, and learning-driven optimization.</desc>
+<style>
+.rd-bg{fill:#faf8f3}
+.rd-year{font-family:'Helvetica Neue',Arial,sans-serif;font-size:10.5px;font-weight:600;letter-spacing:.14em;fill:#6d6a64}
+.rd-grid{stroke:rgba(29,35,43,.08);stroke-width:1;stroke-dasharray:2 4}
+.rd-lane-line{stroke:#d6d1c7;stroke-width:1}
+.rd-lane-arrow{stroke:#d6d1c7;stroke-width:1;fill:none}
+.rd-lane-label{font-family:'Helvetica Neue',Arial,sans-serif;font-size:9.5px;font-weight:600;letter-spacing:.04em;fill:#1d232b}
+.rd-dot{fill:#1d232b;stroke:#faf8f3;stroke-width:2}
+.rd-dot.award{fill:#8a3f2c}
+.rd-id{font-family:'Helvetica Neue',Arial,sans-serif;font-size:10px;font-weight:700;letter-spacing:.04em;fill:#6d6a64}
+.rd-title{font-family:'Helvetica Neue',Arial,sans-serif;font-size:11px;font-weight:400;fill:#1d232b}
+</style>
+<rect class="rd-bg" width="780" height="356"/>
+<line class="rd-grid" x1="168.5" y1="36" x2="168.5" y2="340"/>
+<text class="rd-year" x="168.5" y="26" text-anchor="middle">2021</text>
+<line class="rd-grid" x1="274.5" y1="36" x2="274.5" y2="340"/>
+<text class="rd-year" x="274.5" y="26" text-anchor="middle">2022</text>
+<line class="rd-grid" x1="380.5" y1="36" x2="380.5" y2="340"/>
+<text class="rd-year" x="380.5" y="26" text-anchor="middle">2023</text>
+<line class="rd-grid" x1="486.4" y1="36" x2="486.4" y2="340"/>
+<text class="rd-year" x="486.4" y="26" text-anchor="middle">2024</text>
+<line class="rd-grid" x1="592.4" y1="36" x2="592.4" y2="340"/>
+<text class="rd-year" x="592.4" y="26" text-anchor="middle">2025</text>
+<line class="rd-grid" x1="698.4" y1="36" x2="698.4" y2="340"/>
+<text class="rd-year" x="698.4" y="26" text-anchor="middle">2026</text>
+<line class="rd-lane-line" x1="142" y1="82" x2="756" y2="82"/>
+<path class="rd-lane-arrow" d="M 755 79 L 762 82 L 755 85" fill="none"/>
+<text class="rd-lane-label" x="128" y="77" text-anchor="end">TIMING</text>
+<text class="rd-lane-label" x="128" y="89" text-anchor="end">PREDICTION</text>
+<g class="rd-node">
+<circle class="rd-dot" cx="401.7" cy="82" r="4"/>
+<text class="rd-id" x="401.7" y="99" text-anchor="middle">C8</text>
+<text class="rd-title" x="401.7" y="112" text-anchor="middle">Restructure-tolerant</text>
+<text class="rd-title" x="401.7" y="124" text-anchor="middle">timing prediction</text>
+</g>
+<g class="rd-node">
+<circle class="rd-dot" cx="613.6" cy="82" r="4"/>
+<text class="rd-id" x="613.6" y="99" text-anchor="middle">J7</text>
+<text class="rd-title" x="613.6" y="112" text-anchor="middle">PRO-TIME</text>
+<text class="rd-title" x="613.6" y="124" text-anchor="middle">timing prediction</text>
+</g>
+<g class="rd-node">
+<circle class="rd-dot" cx="709.0" cy="82" r="4"/>
+<text class="rd-id" x="709.0" y="99" text-anchor="middle">J10</text>
+<text class="rd-title" x="709.0" y="112" text-anchor="middle">LibTimer</text>
+<text class="rd-title" x="709.0" y="124" text-anchor="middle">library-aware timing</text>
+</g>
+<line class="rd-lane-line" x1="142" y1="190" x2="756" y2="190"/>
+<path class="rd-lane-arrow" d="M 755 187 L 762 190 L 755 193" fill="none"/>
+<text class="rd-lane-label" x="128" y="185" text-anchor="end">CONGESTION &amp;</text>
+<text class="rd-lane-label" x="128" y="197" text-anchor="end">LAYOUT LEARNING</text>
+<g class="rd-node">
+<circle class="rd-dot" cx="168.5" cy="190" r="4"/>
+<text class="rd-id" x="168.5" y="207" text-anchor="middle">C1</text>
+<text class="rd-title" x="168.5" y="220" text-anchor="middle">Hotspot detector</text>
+<text class="rd-title" x="168.5" y="232" text-anchor="middle">adversarial attack</text>
+</g>
+<g class="rd-node">
+<circle class="rd-dot" cx="454.6" cy="190" r="4"/>
+<text class="rd-id" x="454.6" y="207" text-anchor="middle">C11 · J6</text>
+<text class="rd-title" x="454.6" y="220" text-anchor="middle">Lay-Net congestion</text>
+<text class="rd-title" x="454.6" y="232" text-anchor="middle">prediction</text>
+</g>
+<line class="rd-lane-line" x1="142" y1="298" x2="756" y2="298"/>
+<path class="rd-lane-arrow" d="M 755 295 L 762 298 L 755 301" fill="none"/>
+<text class="rd-lane-label" x="128" y="293" text-anchor="end">LEARNING-DRIVEN</text>
+<text class="rd-lane-label" x="128" y="305" text-anchor="end">OPTIMIZATION</text>
+<g class="rd-node">
+<circle class="rd-dot" cx="168.5" cy="298" r="4"/>
+<text class="rd-id" x="168.5" y="315" text-anchor="middle">C3</text>
+<text class="rd-title" x="168.5" y="328" text-anchor="middle">Deep-learning</text>
+<text class="rd-title" x="168.5" y="340" text-anchor="middle">routability optimization</text>
+</g>
+<g class="rd-node">
+<circle class="rd-dot" cx="200.3" cy="298" r="4"/>
+<text class="rd-id" x="200.3" y="262" text-anchor="middle">C4 · J1</text>
+<text class="rd-title" x="200.3" y="275" text-anchor="middle">Multi-fidelity HLS</text>
+<text class="rd-title" x="200.3" y="287" text-anchor="middle">optimization</text>
+</g>
+<g class="rd-node">
+<circle class="rd-dot" cx="401.7" cy="298" r="4"/>
+<text class="rd-id" x="401.7" y="315" text-anchor="middle">C7</text>
+<text class="rd-title" x="401.7" y="328" text-anchor="middle">Distribution-shift</text>
+<text class="rd-title" x="401.7" y="340" text-anchor="middle">congestion optimization</text>
+</g>
+<g class="rd-node">
+<circle class="rd-dot" cx="459.9" cy="298" r="4"/>
+<text class="rd-id" x="459.9" y="262" text-anchor="middle">C9</text>
+<text class="rd-title" x="459.9" y="275" text-anchor="middle">Deep Steiner-point</text>
+<text class="rd-title" x="459.9" y="287" text-anchor="middle">timing refinement</text>
+</g>
+<g class="rd-node">
+<circle class="rd-dot" cx="634.8" cy="298" r="4"/>
+<text class="rd-id" x="634.8" y="315" text-anchor="middle">C13</text>
+<text class="rd-title" x="634.8" y="328" text-anchor="middle">ThePlace thermal</text>
+<text class="rd-title" x="634.8" y="340" text-anchor="middle">optimization</text>
+</g>
+</svg>

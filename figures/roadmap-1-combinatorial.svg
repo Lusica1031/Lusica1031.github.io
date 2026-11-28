@@ -1,0 +1,87 @@
+<svg class="roadmap-svg" width="780" height="356" viewBox="0 0 780 356" role="img" aria-labelledby="rm1-title rm1-desc" xmlns="http://www.w3.org/2000/svg">
+<title id="rm1-title">Topic 1 roadmap: combinatorial algorithms for physical design</title>
+<desc id="rm1-desc">A timeline from 2021 to 2026 across three lanes: routing and interconnect, placement and synthesis, and timing and clock optimization.</desc>
+<style>
+.rd-bg{fill:#faf8f3}
+.rd-year{font-family:'Helvetica Neue',Arial,sans-serif;font-size:10.5px;font-weight:600;letter-spacing:.14em;fill:#6d6a64}
+.rd-grid{stroke:rgba(29,35,43,.08);stroke-width:1;stroke-dasharray:2 4}
+.rd-lane-line{stroke:#d6d1c7;stroke-width:1}
+.rd-lane-arrow{stroke:#d6d1c7;stroke-width:1;fill:none}
+.rd-lane-label{font-family:'Helvetica Neue',Arial,sans-serif;font-size:9.5px;font-weight:600;letter-spacing:.04em;fill:#1d232b}
+.rd-dot{fill:#1d232b;stroke:#faf8f3;stroke-width:2}
+.rd-dot.award{fill:#8a3f2c}
+.rd-id{font-family:'Helvetica Neue',Arial,sans-serif;font-size:10px;font-weight:700;letter-spacing:.04em;fill:#6d6a64}
+.rd-title{font-family:'Helvetica Neue',Arial,sans-serif;font-size:11px;font-weight:400;fill:#1d232b}
+</style>
+<rect class="rd-bg" width="780" height="356"/>
+<line class="rd-grid" x1="172.5" y1="36" x2="172.5" y2="340"/>
+<text class="rd-year" x="172.5" y="26" text-anchor="middle">2021</text>
+<line class="rd-grid" x1="274.1" y1="36" x2="274.1" y2="340"/>
+<text class="rd-year" x="274.1" y="26" text-anchor="middle">2022</text>
+<line class="rd-grid" x1="375.8" y1="36" x2="375.8" y2="340"/>
+<text class="rd-year" x="375.8" y="26" text-anchor="middle">2023</text>
+<line class="rd-grid" x1="477.4" y1="36" x2="477.4" y2="340"/>
+<text class="rd-year" x="477.4" y="26" text-anchor="middle">2024</text>
+<line class="rd-grid" x1="579.0" y1="36" x2="579.0" y2="340"/>
+<text class="rd-year" x="579.0" y="26" text-anchor="middle">2025</text>
+<line class="rd-grid" x1="680.7" y1="36" x2="680.7" y2="340"/>
+<text class="rd-year" x="680.7" y="26" text-anchor="middle">2026</text>
+<line class="rd-lane-line" x1="142" y1="82" x2="756" y2="82"/>
+<path class="rd-lane-arrow" d="M 755 79 L 762 82 L 755 85" fill="none"/>
+<text class="rd-lane-label" x="128" y="77" text-anchor="end">ROUTING &amp;</text>
+<text class="rd-lane-label" x="128" y="89" text-anchor="end">INTERCONNECT</text>
+<g class="rd-node">
+<circle class="rd-dot award" cx="294.5" cy="82" r="4"/>
+<text class="rd-id" x="294.5" y="99" text-anchor="middle">C6</text>
+<text class="rd-title" x="294.5" y="112" text-anchor="middle">FastGR</text>
+<text class="rd-title" x="294.5" y="124" text-anchor="middle">GPU global routing</text>
+</g>
+<g class="rd-node">
+<circle class="rd-dot" cx="396.1" cy="82" r="4"/>
+<text class="rd-id" x="396.1" y="99" text-anchor="middle">J2 · C10</text>
+<text class="rd-title" x="396.1" y="112" text-anchor="middle">FastGR-LZ</text>
+<text class="rd-title" x="396.1" y="124" text-anchor="middle">IJCAI invited paper</text>
+</g>
+<g class="rd-node">
+<circle class="rd-dot" cx="579.0" cy="82" r="4"/>
+<text class="rd-id" x="579.0" y="99" text-anchor="middle">J5</text>
+<text class="rd-title" x="579.0" y="112" text-anchor="middle">Routing-topology</text>
+<text class="rd-title" x="579.0" y="124" text-anchor="middle">timing optimization</text>
+</g>
+<g class="rd-node">
+<circle class="rd-dot" cx="685.8" cy="82" r="4"/>
+<text class="rd-id" x="685.8" y="99" text-anchor="middle">C18 · J9</text>
+<text class="rd-title" x="685.8" y="112" text-anchor="middle">Submodular Planning</text>
+<text class="rd-title" x="685.8" y="124" text-anchor="middle">SAT rip-up/reroute</text>
+</g>
+<line class="rd-lane-line" x1="142" y1="190" x2="756" y2="190"/>
+<path class="rd-lane-arrow" d="M 755 187 L 762 190 L 755 193" fill="none"/>
+<text class="rd-lane-label" x="128" y="185" text-anchor="end">PLACEMENT &amp;</text>
+<text class="rd-lane-label" x="128" y="197" text-anchor="end">SYNTHESIS</text>
+<g class="rd-node">
+<circle class="rd-dot" cx="172.5" cy="190" r="4"/>
+<text class="rd-id" x="172.5" y="207" text-anchor="middle">C2</text>
+<text class="rd-title" x="172.5" y="220" text-anchor="middle">Physical synthesis</text>
+<text class="rd-title" x="172.5" y="232" text-anchor="middle">for NN processors</text>
+</g>
+<g class="rd-node">
+<circle class="rd-dot" cx="294.5" cy="190" r="4"/>
+<text class="rd-id" x="294.5" y="207" text-anchor="middle">C5</text>
+<text class="rd-title" x="294.5" y="220" text-anchor="middle">timing-driven GP</text>
+</g>
+<g class="rd-node">
+<circle class="rd-dot" cx="396.1" cy="190" r="4"/>
+<text class="rd-id" x="396.1" y="207" text-anchor="middle">J3</text>
+<text class="rd-title" x="396.1" y="220" text-anchor="middle">timing-driven DP</text>
+</g>
+<line class="rd-lane-line" x1="142" y1="298" x2="756" y2="298"/>
+<path class="rd-lane-arrow" d="M 755 295 L 762 298 L 755 301" fill="none"/>
+<text class="rd-lane-label" x="128" y="293" text-anchor="end">TIMING &amp; CLOCK</text>
+<text class="rd-lane-label" x="128" y="305" text-anchor="end">OPTIMIZATION</text>
+<g class="rd-node">
+<circle class="rd-dot" cx="645.1" cy="298" r="4"/>
+<text class="rd-id" x="645.1" y="315" text-anchor="middle">C14</text>
+<text class="rd-title" x="645.1" y="328" text-anchor="middle">Pulsed-latch clock</text>
+<text class="rd-title" x="645.1" y="340" text-anchor="middle">power optimization</text>
+</g>
+</svg>
